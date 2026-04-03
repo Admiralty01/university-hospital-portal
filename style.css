@@ -1,0 +1,55 @@
+* {
+	box-sizing: border-box;
+}
+body {
+	display: flex;
+	flex-direction: column;
+	margin: 0px;
+}
+.logo {
+	display: flex;
+	flex-direction: column;
+	height: 5rem;
+	width: 5rem;
+	top: 0;
+}
+.nav-bar {
+	border: 3px solid rgb(18, 86, 8);
+	font-style: inter;
+}
+.nav-bar a {
+	color: rgb(18, 86, 8);
+	font-size: 25px;
+}
+.nav-bar div {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	margin: 25px 0px 25px 0px;
+}
+.login-card {
+	background-color: white;
+	border-radius: 20px;
+	border: 0px solid black;
+	width: 40%;
+	height: 20rem;
+	margin-left: 30%;
+	color: rgb(18, 86, 8);
+	box-shadow: 0px 2px 4px 2px rgb(18, 86, 8);
+}
+
+.login-card h2 {
+	display: flex;
+	justify-self: center;
+	align-items: center;
+}
+.login-card input {
+	border-radius: 5px;
+	border: 2px solid rgb(18, 86, 8);
+	margin: 10px 0px 10px 0px;
+	height: 2rem;
+}
+.login-card label {
+	font-weight: 400;
+	margin: 0.8rem;
+}
